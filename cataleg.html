@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="ca">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Catàleg · PixelScore</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estil.css">
+  </head>
+  <body>
+    <header class="capcalera">
+      <a class="logo" href="index.html" aria-label="PixelScore, inici">Pixel<b>Score</b></a>
+      <nav aria-label="Navegació principal">
+        <ul class="menu">
+          <li><a href="index.html">Inici</a></li>
+          <li><a href="cataleg.html" aria-current="page">Catàleg</a></li>
+          <li><a href="xat.html">Xat</a></li>
+          <li><a href="galeria.html">Galeria</a></li>
+          <li><a href="enllacos.html">Enllaços</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main class="pagina sola">
+      <div class="cataleg">
+        <aside class="filtres" aria-label="Filtres">
+          <h2>Filtres</h2>
+          <form action="#">
+            <fieldset>
+              <legend>Gènere</legend>
+              <label>
+                <input type="checkbox" name="genere">Acció
+              </label>
+              <label>
+                <input type="checkbox" name="genere">RPG
+              </label>
+              <label>
+                <input type="checkbox" name="genere">Plataformes
+              </label>
+              <label>
+                <input type="checkbox" name="genere">Puzles
+              </label>
+              <label>
+                <input type="checkbox" name="genere">Simulació
+              </label>
+            </fieldset>
+            <fieldset>
+              <legend>Plataforma</legend>
+              <label>
+                <input type="checkbox" name="plataforma">PC
+              </label>
+              <label>
+                <input type="checkbox" name="plataforma">PlayStation
+              </label>
+              <label>
+                <input type="checkbox" name="plataforma">Xbox
+              </label>
+              <label>
+                <input type="checkbox" name="plataforma">Switch
+              </label>
+            </fieldset>
+            <fieldset>
+              <legend>Puntuació mínima</legend>
+              <input type="range" min="1" max="10" value="7" aria-label="Puntuació mínima">
+            </fieldset>
+            <fieldset>
+              <legend>Data de llançament</legend>
+              <select aria-label="Data de llançament">
+                <option>Qualsevol any</option>
+                <option>2020–2026</option>
+                <option>2010–2019</option>
+                <option>Abans del 2010</option>
+              </select>
+            </fieldset>
+            <button class="btn" type="submit">Aplicar filtres</button>
+          </form>
+        </aside>
+        <section>
+          <h1>Catàleg</h1>
+          <form class="cercador" action="#" role="search">
+            <input type="search" placeholder="Cerca un videojoc pel nom" aria-label="Cercar videojoc">
+          </form>
+          <div class="graella">
+            <a class="carta" href="valoracio.html">
+              <div class="coberta c1" role="img" aria-label="Portada de Hades">Hades</div>
+              <h3>Hades</h3>
+              <p><span class="nota">★ 9.3</span> · Acció</p>
+            </a>
+            <a class="carta" href="valoracio.html">
+              <div class="coberta c3" role="img" aria-label="Portada de Celeste">Celeste</div>
+              <h3>Celeste</h3>
+              <p><span class="nota">★ 9.1</span> · Plataformes</p>
+            </a>
+            <a class="carta" href="valoracio.html">
+              <div class="coberta c4" role="img" aria-label="Portada de Stardew Valley">Stardew Valley</div>
+              <h3>Stardew Valley</h3>
+              <p><span class="nota">★ 9.0</span> · Simulació</p>
+            </a>
+            <a class="carta" href="valoracio.html">
+              <div class="coberta c5" role="img" aria-label="Portada de Hollow Knight">Hollow Knight</div>
+              <h3>Hollow Knight</h3>
+              <p><span class="nota">★ 9.2</span> · Metroidvania</p>
+            </a>
+            <a class="carta" href="valoracio.html">
+              <div class="coberta c6" role="img" aria-label="Portada de Portal 2">Portal 2</div>
+              <h3>Portal 2</h3>
+              <p><span class="nota">★ 9.5</span> · Puzles</p>
+            </a>
+            <a class="carta" href="valoracio.html">
+              <div class="coberta c7" role="img" aria-label="Portada de The Witcher 3">The Witcher 3</div>
+              <h3>The Witcher 3</h3>
+              <p><span class="nota">★ 9.4</span> · RPG</p>
+            </a>
+            <a class="carta" href="valoracio.html">
+              <div class="coberta c2" role="img" aria-label="Portada de Elden Ring">Elden Ring</div>
+              <h3>Elden Ring</h3>
+              <p><span class="nota">★ 9.6</span> · RPG</p>
+            </a>
+            <a class="carta" href="valoracio.html">
+              <div class="coberta c8" role="img" aria-label="Portada de Disco Elysium">Disco Elysium</div>
+              <h3>Disco Elysium</h3>
+              <p><span class="nota">★ 9.0</span> · RPG</p>
+            </a>
+            <a class="carta" href="valoracio.html">
+              <div class="coberta c1" role="img" aria-label="Portada de Hades">Hades</div>
+              <h3>Hades</h3>
+              <p><span class="nota">★ 9.3</span> · Acció</p>
+            </a>
+            <a class="carta" href="valoracio.html">
+              <div class="coberta c3" role="img" aria-label="Portada de Celeste">Celeste</div>
+              <h3>Celeste</h3>
+              <p><span class="nota">★ 9.1</span> · Plataformes</p>
+            </a>
+            <a class="carta" href="valoracio.html">
+              <div class="coberta c4" role="img" aria-label="Portada de Stardew Valley">Stardew Valley</div>
+              <h3>Stardew Valley</h3>
+              <p><span class="nota">★ 9.0</span> · Simulació</p>
+            </a>
+            <a class="carta" href="valoracio.html">
+              <div class="coberta c5" role="img" aria-label="Portada de Hollow Knight">Hollow Knight</div>
+              <h3>Hollow Knight</h3>
+              <p><span class="nota">★ 9.2</span> · Metroidvania</p>
+            </a>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer class="peu">
+      <div>
+        <a class="logo" href="index.html">Pixel<b>Score</b></a>
+        <p>Descobreix i valora videojocs.</p>
+      </div>
+      <div>
+        <h2>Contacte</h2>
+        <p><a href="mailto:contacte@pixelscore.example">contacte@pixelscore.example</a></p>
+        <p>Creadors: Nom Cognom</p>
+      </div>
+      <div>
+        <h2>Segueix-nos</h2>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">X</a></li>
+          <li><a href="#">Discord</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Més</h2>
+        <ul>
+          <li><a href="enllacos.html">Enllaços d'interès</a></li>
+          <li><a href="galeria.html">Galeria</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,432 @@
+
+/* ==================================================
+   1. PART GLOBAL
+   Estils compartits per totes les pàgines
+   ================================================== */
+
+/* VARIABLES */
+:root {
+  --background: #15122b;
+  --sf: #221d45;
+  --sf2: #2e2860;
+  --tx: #eceaf7;
+  --mut: #a9a4cf;
+  --ac: #ffb627;
+  --mn: #46e3b7;
+  --r: 14px;
+  --font: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+}
+
+/* CONFIGURACIÓ GENERAL */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font);
+  background: var(--background);
+  color: var(--tx);
+  line-height: 1.55;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: 3px solid var(--mn);
+  outline-offset: 3px;
+}
+
+/* CAPÇALERA I NAVBAR */
+.capcalera {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 2rem;
+  padding: 0.8rem 5%;
+  background: var(--sf);
+  border-bottom: 2px solid var(--sf2);
+}
+
+.logo {
+  font-weight: 800;
+  font-size: 1.5rem;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  list-style: none;
+}
+
+.menu a {
+  display: block;
+  padding: 0.45rem 1rem;
+  border-radius: 99px;
+  color: var(--mut);
+}
+
+.menu a:hover,
+.menu a[aria-current="page"] {
+  background: var(--ac);
+  color: var(--background);
+}
+
+/* CONTINGUT GENERAL */
+.pagina {
+  width: min(1200px, 92%);
+  margin: 2rem auto;
+}
+
+/* TÍTOLS I TEXTOS */
+h1 {
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.intro {
+  color: var(--mut);
+  max-width: 60ch;
+  margin: 0.6rem 0 1.5rem;
+}
+
+/* PEU DE PÀGINA */
+.peu {
+  background: var(--sf);
+  padding: 2rem 5%;
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(200px, 1fr)
+  );
+  gap: 1.5rem;
+  color: var(--mut);
+}
+
+.peu h2 {
+  font-size: 1rem;
+  color: var(--tx);
+}
+
+.peu ul {
+  list-style: none;
+}
+
+.peu a:hover {
+  color: var(--ac);
+}
+
+
+/* ==================================================
+   2. PART INDEX
+   Estructura de la pàgina principal
+   ================================================== */
+
+/* PORTADA PRINCIPAL */
+.hero {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  border-radius: var(--r);
+}
+
+.slide {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+  min-height: 340px;
+  padding: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 0.6rem;
+}
+
+/* ETIQUETES DE LES PORTADES */
+.etiquetes {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.etiq {
+  background: var(--sf2);
+  padding: 0.2rem 0.8rem;
+  border-radius: 99px;
+  font-size: 0.85rem;
+}
+
+/* FLETXES I PUNTS DEL SLIDER */
+.fletxa {
+  position: absolute;
+  top: 50%;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 1.8rem;
+}
+
+.esq {
+  left: 1rem;
+}
+
+.dre {
+  right: 1rem;
+}
+
+.punts {
+  display: flex;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.8rem;
+}
+
+.punts a {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--sf2);
+}
+
+/* FILES HORITZONTALS DE CARTES */
+.fila {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  padding: 0.8rem 0.2rem 1.2rem;
+  margin-bottom: 1rem;
+  scroll-snap-type: x proximity;
+}
+
+.fila .carta {
+  flex: 0 0 160px;
+  scroll-snap-align: start;
+}
+
+/* GRAELLA DE CARTES */
+.graella {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fill,
+    minmax(160px, 1fr)
+  );
+  gap: 1.2rem;
+}
+
+/* TARGETES DE VIDEOJOCS */
+.carta {
+  display: block;
+}
+
+/* PORTADES DE LES TARGETES */
+.coberta {
+  aspect-ratio: 3 / 4;
+  border-radius: var(--r);
+  display: flex;
+  align-items: flex-end;
+  padding: 0.8rem;
+  font-weight: 800;
+  font-size: 1.1rem;
+  line-height: 1.1;
+}
+
+/* TÍTOLS I VALORACIONS */
+.carta h3 {
+  font-size: 1rem;
+  margin-top: 0.5rem;
+}
+
+.nota {
+  color: var(--ac);
+  font-weight: 700;
+}
+
+/* COLORS DE LES PORTADES DE MOSTRA */
+.c1 { background: linear-gradient(160deg, #c0392b, #2c0a1e); }
+.c2 { background: linear-gradient(160deg, #f1b24a, #6b2d5c); }
+.c3 { background: linear-gradient(160deg, #2bb3a3, #1a2a6c); }
+.c4 { background: linear-gradient(160deg, #7bc47f, #2f5233); }
+.c5 { background: linear-gradient(160deg, #8e7cc3, #1b1b3a); }
+.c6 { background: linear-gradient(160deg, #4fa3e0, #0b2545); }
+.c7 { background: linear-gradient(160deg, #e86f51, #3d1c4f); }
+.c8 { background: linear-gradient(160deg, #b8c0cc, #3a3f58); }
+
+
+/* ==================================================
+   3. PART CATÀLEG
+   Estructura dels filtres i dels resultats
+   ================================================== */
+
+/* DISTRIBUCIÓ GENERAL DEL CATÀLEG */
+.cataleg {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+/* ZONA DELS FILTRES */
+.filtres {
+  background: var(--sf);
+  padding: 1.2rem;
+  border-radius: var(--r);
+}
+
+/* BUSCADOR */
+.cercador {
+  margin-bottom: 1.5rem;
+}
+
+/* FORMULARIS I CAMPS */
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 0.6rem 0.9rem;
+  border-radius: 10px;
+  border: 2px solid var(--sf2);
+  background: var(--background);
+  color: var(--tx);
+  font: inherit;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+  width: auto;
+  margin-right: 0.5rem;
+}
+
+label {
+  display: block;
+  margin: 0.4rem 0;
+}
+
+fieldset {
+  border: 0;
+  margin-bottom: 1.2rem;
+}
+
+legend {
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+
+/* RESULTATS DEL CATÀLEG
+   Es reutilitza la classe .graella i .carta
+   definida a la part INDEX.
+*/
+
+
+/* ==================================================
+   4. PART GALERIA
+   Estructura de la galeria d'imatges
+   ================================================== */
+
+/* XIPS O CATEGORIES */
+.xips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.2rem;
+}
+
+.xips a {
+  padding: 0.35rem 1rem;
+  border-radius: 99px;
+  background: var(--sf);
+}
+
+/* GRAELLA DE LA GALERIA */
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fill,
+    minmax(220px, 1fr)
+  );
+  gap: 1rem;
+}
+
+/* MARC DE CADA IMATGE */
+.galeria figure {
+  aspect-ratio: 16 / 10;
+  border-radius: var(--r);
+  overflow: hidden;
+  position: relative;
+}
+
+/* IMATGES */
+.galeria figure > div {
+  height: 100%;
+}
+
+/* ENLLAÇ DE LA IMATGE */
+.galeria figure a {
+  display: block;
+  height: 100%;
+}
+
+/* PEU DE FOTO */
+.galeria figcaption {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 0.6rem 0.8rem;
+  background: rgba(0, 0, 0, 0.7);
+  font-size: 0.9rem;
+}
+
+/* AMPLIACIÓ D'IMATGES */
+.llum {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  background: rgba(10, 8, 25, 0.92);
+  place-items: center;
+  padding: 1rem;
+}
+
+.llum:target {
+  display: grid;
+}
+
+.llum .gran {
+  width: min(900px, 100%);
+  aspect-ratio: 16 / 10;
+  border-radius: var(--r);
+  display: flex;
+  align-items: flex-end;
+  padding: 1rem;
+  font-weight: 700;
+}
+
+.tanca {
+  position: absolute;
+  top: 1rem;
+  right: 1.5rem;
+  font-size: 2.5rem;
+}
+
+
